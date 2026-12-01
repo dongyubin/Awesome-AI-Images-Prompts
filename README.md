@@ -70,6 +70,7 @@ GPT Image 2 (also known as GPT-Image-2 or Image V2) is OpenAI's next-generation 
 ### GPT Image 2.5
 
 - [Chang-Hai/awesome-gpt-image-2.5-prompts](https://github.com/Chang-Hai/awesome-gpt-image-2.5-prompts)：87 条提示词，配套 ImgKick 实际出图、实测提示词、参数与参考图；提供中英文说明、JSON 数据及逐来源署名和许可说明，也记录效果局限。
+- [Prompt Seen](https://promptseen.dev/zh-hans/)（[GitHub](https://github.com/picontapLab/prompt-seen)）：360 条 GPT Image 2.5 / 2.6 提示词记录，其中 359 条附逐字提交的提示词和原始输出图，137 条附所用参考图，20 条写明实测中看到的效果限制；另有 101 个可替换字段的模板，中英文 JSON 数据集可直接下载。免费，免注册。
 
 ### Gemini Nano Banana Pro
 
