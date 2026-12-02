@@ -71,6 +71,10 @@ GPT Image 2 (also known as GPT-Image-2 or Image V2) is OpenAI's next-generation 
 
 - [Chang-Hai/awesome-gpt-image-2.5-prompts](https://github.com/Chang-Hai/awesome-gpt-image-2.5-prompts)：87 条提示词，配套 ImgKick 实际出图、实测提示词、参数与参考图；提供中英文说明、JSON 数据及逐来源署名和许可说明，也记录效果局限。
 
+### MiniMax H3 Image
+
+- [chaojieY26/awesome-h3-image-prompts](https://github.com/chaojieY26/awesome-h3-image-prompts)：46 条实测的 MiniMax H3 Image 提示词，分九类（长文字、角色设定图、产品图、电影感、多参考图合成、中文书法、圣诞照片等），每条附完整提示词和实际出图，编辑类附输入参考图；CC BY 4.0。
+
 ### Gemini Nano Banana Pro
 
 1. [glidea/banana-prompt-quicker](https://github.com/glidea/banana-prompt-quicker): : 🍌Awesome Prompts; Nano Banana；Banana Pro; Gemini；AI Studio；Prompt Quickly [商店版本 1.3.0，最新版本 1.4.0+，可选择本地安装抢先体验新功能]
