@@ -2,14 +2,14 @@
 
 - [国内购买 ChatGPT Plus 使用 GPT Image 2 进行 AI 图片创作](https://ios.wwkejishe.top/chatgpt-image-2.html)
 
-适用于 Awesome Gemini Nano-banana Pro/2 Image（纳米香蕉🍌）、即梦、豆包 Seedream 4.0、Hunyuan 3.0、ChatGPT-4o、Grok Image、FLUX、Ideogram、Imagen、Leonardo Ai、Midjourney、Qwen-Image-2512、Seedance 2.0、GPT-Image-2、MiniMax H3 等AI生图大模型的提示词
+适用于 Awesome Gemini Nano-banana 3/Pro/2 Image（纳米香蕉🍌）、即梦、豆包 Seedream 4.0、Hunyuan 3.0、ChatGPT-4o、Grok Image、FLUX、Ideogram、Imagen、Leonardo Ai、Midjourney、Qwen-Image-2512、Seedance 2.0、GPT-Image-2、MiniMax H3 等AI生图大模型的提示词
 
-|          | GPT-Image-2 | Nano Banana Pro/2 | Nano-banana | Seedance 2.0 | 即梦 | MiniMax H3 | 豆包 Seedream 4.0 | Hunyuan 3.0 | ChatGPT-4o | Qwen-Image-2512 | Wan2.7  Image |
-| -------- | ----------- | ----------------- | ----------- | ------------ | ---- | ---------- | ----------------- | ----------- | ---------- | --------------- | ------------- |
-| 文生图   | ✅           | ✅                 | ✅           |              | ✅    |            | ✅                 | ✅           | ✅          | ✅               | ✅             |
-| 图生图   | ✅           | ✅                 | ✅           |              | ✅    |            | ✅                 | ❌           | ✅          | ✅               | ✅             |
-| 文生视频 |             |                   |             | ✅            |      |            |                   |             |            |                 |               |
-| 图生视频 |             |                   |             | ✅            |      |            |                   |             |            |                 |               |
+|          | GPT-Image-2 | Nano Banana Pro/2 | Nano Banana 3 | Nano-banana | Seedance 2.0 | 即梦 | MiniMax H3 | 豆包 Seedream 4.0 | Hunyuan 3.0 | ChatGPT-4o | Qwen-Image-2512 | Wan2.7  Image |
+| -------- | ----------- | ----------------- | ------------- | ----------- | ------------ | ---- | ---------- | ----------------- | ----------- | ---------- | --------------- | ------------- |
+| 文生图   | ✅           | ✅                 | ✅             | ✅           |              | ✅    |            | ✅                 | ✅           | ✅          | ✅               | ✅             |
+| 图生图   | ✅           | ✅                 | ✅             | ✅           |              | ✅    |            | ✅                 | ❌           | ✅          | ✅               | ✅             |
+| 文生视频 |             |                   |               |              | ✅            |      |            |                   |             |            |                 |               |
+| 图生视频 |             |                   |               |              | ✅            |      |            |                   |             |            |                 |               |
 
 ## GPTPlus Codex、Claude Code、Gemini
 
@@ -97,6 +97,10 @@ GPT Image 2 (also known as GPT-Image-2 or Image V2) is OpenAI's next-generation 
 21. [40+ Nano Banana Pro Prompts (Copy & Paste) for Gemini](https://www.fotor.com/blog/nano-banana-model-prompts/)：热门风格合集
 22. [AI Prompt Nav - Discover the Best AI Prompts & Tools](https://www.aipromptnav.com/)：发现最好的 AI 提示词 与工具，精选 Nano Banana, Midjourney, Stable Diffusion 等高质量提示词库。
 23. [PicGens - 免费 AI 生图提示词图库](https://www.picgens.com/models/nano-banana)（[中文指南](https://www.picgens.com/zh/nano-banana)）：约 3,700 条公开分享的提示词，每张卡片展示真实生成图和创作者分享的原始提示词，标注模型（Nano Banana / Nano Banana Pro、GPT Image 2、Midjourney、Seedream 等），附作者署名与原帖链接；可按模型、用途、颜色筛选，一键复制，无需注册。
+
+### Gemini Nano Banana 3
+
+- [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts)：🍌 Nano Banana 3（GEMPIX 3）提示词库，113 条提示词/模板按 10 项能力分组，覆盖精准蒙版编辑、局部对象选择、图层拆分、HEX 色值/字体锁定、透明 PNG 抠图、可编辑 SVG 与曲面贴图、深度重打光、原生 8K 放大、14 图品牌一致性、批量出图；提供 8 种语言 README，CC BY 4.0。
 
 ### GPT-4o
 
