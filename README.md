@@ -113,6 +113,10 @@ GPT Image 2 (also known as GPT-Image-2 or Image V2) is OpenAI's next-generation 
 
 1. [Voyager](https://voyager.nagi.fun/)（Chrome插件、[Github开源地址](https://github.com/Nagi-ovo/gemini-voyager)）：NanoBanana 水印去除
 
+### 照片转线稿与纹身转印
+
+1. [Tattoo Stencil Online](https://tattoostencilonline.com/photo-to-tattoo-stencil)：免费浏览器端照片转纹身热敏转印线稿工具（无需注册，支持无水印 PNG 与 1:1 实寸 PDF 导出、本地虚拟上身试戴与 Nano Banana 3 AI 纹身线稿设计）
+
 ## 图片生成Skills
 
 支持 Claude Code、OpenClaw
