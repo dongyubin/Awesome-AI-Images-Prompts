@@ -35,6 +35,8 @@
 - [椒图AI](https://www.jiaotuai.cn/?invite=667Q6)：新用户赠送 100 积分
 - [MeiGen - Free GPT Image 2 & Nano Banana Prompts Gallery](https://www.meigen.ai/)：每日 20 积分（已支持 GPT Image 2）
 
+- [Veida AI](https://veida.ai/)：Unlimited free AI image generator. Sign in with Google to make pictures and edit your own photos on Veida AI Image v1 with no limit and no card.（同时支持 GPT Image 2.5、Nano Banana Pro、Nano Banana 2.1 与远程 MCP `https://veida.ai/api/mcp`）
+
 ### API 开发使用
 
 - [Kie](https://kie.ai?ref=1b87846a567f5c45eced7acdc284af99)：支持AI视频（Seedance 2.0）、AI生图（Nano Banana Pro、GPT Image 2等生图大模型）、AI音乐（Suno）、LLM AI 聊天
